@@ -44,6 +44,6 @@ const en = {
     topics: { ai: 'Artificial Intelligence', vision: 'Computer Vision', web: 'Web Development', automation: 'Automation', other: 'Other' },
     send: 'Send', sending: 'Sending…', success: 'Thank you! We will get back to you soon.', error: 'Something went wrong. Please try again.',
   },
-  footer: { rights: 'All rights reserved.' },
+  footer: { about: 'Intelligent solutions built on AI, computer vision and modern software.', links: 'Quick Links', contact: 'Contact', social: 'Follow Us', phone: 'Phone', email: 'Email', rights: 'All rights reserved.' },
 };
 export default en;
