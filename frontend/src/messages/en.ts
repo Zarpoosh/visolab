@@ -39,7 +39,7 @@ const en = {
   ],
   banner: { title: 'Have an Idea?', text: "Let's Build Something Intelligent.", button: 'Start a Project' },
   contact: {
-    title: 'Start a Project',
+    title: 'Order a Project',
     fields: { name: 'Full name', email: 'Email', company: 'Company (optional)', topic: 'Topic', message: 'Describe your project' },
     topics: { ai: 'Artificial Intelligence', vision: 'Computer Vision', web: 'Web Development', automation: 'Automation', other: 'Other' },
     send: 'Send', sending: 'Sending…', success: 'Thank you! We will get back to you soon.', error: 'Something went wrong. Please try again.',

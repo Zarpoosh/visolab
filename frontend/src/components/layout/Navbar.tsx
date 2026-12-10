@@ -9,22 +9,14 @@ import type { Dict, Locale } from "@/lib/i18n";
 import LocaleSwitch from "./LocaleSwitch";
 import ThemeToggle from "./ThemeToggle";
 
-export default function Navbar({
-  d,
-  locale,
-}: {
-  d: Dict;
-  locale: Locale;
-}) {
+export default function Navbar({ d, locale }: { d: Dict; locale: Locale }) {
   const [isOpen, setIsOpen] = useState(false);
 
   const closeMenu = () => setIsOpen(false);
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200/60 bg-white/80 backdrop-blur-xl dark:border-white/10 dark:bg-[#070d1f]/80">
-
       <div className="container-x flex h-16 items-center justify-between gap-4">
-
         {/* Logo */}
         <Link
           href={`/${locale}`}
@@ -56,7 +48,6 @@ export default function Navbar({
 
         {/* Desktop Actions + Mobile Controls */}
         <div className="flex items-center gap-3">
-
           <LocaleSwitch locale={locale} />
 
           <ThemeToggle />
@@ -64,7 +55,12 @@ export default function Navbar({
           {/* Desktop CTA */}
           <Link
             href={`/${locale}/contact`}
-            className="btn-primary hidden sm:inline-flex"
+            onClick={closeMenu}
+            style={{
+              background:
+                "linear-gradient(88deg, rgba(0,221,237,0.7) 0%, rgba(87,117,199,0.79) 50%, rgba(114,52,191,0.81) 100%)",
+            }}
+            className="btn-primary mt-3 flex w-full justify-center text-white"
           >
             {d.cta.consult}
           </Link>
@@ -79,7 +75,6 @@ export default function Navbar({
             className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200/70 bg-white/60 text-slate-800 shadow-sm transition-all duration-300 hover:bg-slate-100 dark:border-white/10 dark:bg-white/5 dark:text-white dark:hover:bg-white/10 md:hidden"
           >
             <span className="relative flex h-5 w-5 items-center justify-center">
-
               <Menu
                 size={21}
                 className={`absolute transition-all duration-300 ${
@@ -97,10 +92,8 @@ export default function Navbar({
                     : "-rotate-90 scale-0 opacity-0"
                 }`}
               />
-
             </span>
           </button>
-
         </div>
       </div>
 
@@ -115,9 +108,7 @@ export default function Navbar({
             : "pointer-events-none max-h-0 -translate-y-2 opacity-0"
         }`}
       >
-
         <nav className="container-x flex flex-col gap-1 py-4">
-
           {d.nav.map((n, index) => (
             <Link
               key={n.href}
@@ -140,14 +131,16 @@ export default function Navbar({
           <Link
             href={`/${locale}/contact`}
             onClick={closeMenu}
-            className="btn-primary mt-3 flex w-full justify-center"
+            style={{
+              background:
+                "linear-gradient(88deg, rgba(0,221,237,0.7) 0%, rgba(87,117,199,0.79) 50%, rgba(114,52,191,0.81) 100%)",
+            }}
+            className="btn-primary mt-3 flex w-full justify-center text-white"
           >
             {d.cta.consult}
           </Link>
-
         </nav>
       </div>
-
     </header>
   );
 }
