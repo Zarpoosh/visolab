@@ -39,7 +39,7 @@ export default function Navbar({ d, locale }: { d: Dict; locale: Locale }) {
             <Link
               key={n.href}
               href={`/${locale}${n.href === "/" ? "" : n.href}`}
-              className="text-lg transition-colors text-slate-300 duration-200 hover:text-brand"
+              className="text-lg transition-colors text-slate-200 duration-200 hover:text-blue-400"
             >
               {n.label}
             </Link>
