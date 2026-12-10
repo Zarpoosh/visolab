@@ -15,7 +15,7 @@ export default function Navbar({ d, locale }: { d: Dict; locale: Locale }) {
   const closeMenu = () => setIsOpen(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200/60 bg-white/80 backdrop-blur-xl dark:border-white/10 dark:bg-[#070d1f]/80">
+    <header className="sticky top-0 z-50 border-b border-slate-200/60 bg-slate-800 backdrop-blur-xl dark:border-white/10 dark:bg-[#070d1f]/80">
       <div className="container-x flex h-16 items-center justify-between gap-4">
         {/* Logo */}
         <Link
@@ -34,7 +34,7 @@ export default function Navbar({ d, locale }: { d: Dict; locale: Locale }) {
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden items-center gap-6 text-sm md:flex">
+        <nav className="hidden items-center gap-6 text-sm md:flex" >
           {d.nav.map((n) => (
             <Link
               key={n.href}

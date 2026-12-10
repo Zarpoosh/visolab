@@ -38,7 +38,10 @@ export default function Hero({ d, locale }: { d: Dict; locale: Locale }) {
           </p>
 
           <div className="flex flex-wrap gap-4 pt-2">
-            <Link href={`/${locale}/#projects`} className="btn-primary">
+            <Link
+              href={`/${locale}/#projects`}
+              className="btn-primary bg-[linear-gradient(88deg,rgba(0,221,237,0.7)_0%,rgba(87,117,199,0.79)_50%,rgba(114,52,191,0.81)_100%)] text-white"
+            >
               {h.primary}
             </Link>
 

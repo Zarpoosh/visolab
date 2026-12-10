@@ -21,7 +21,7 @@ export default function ThemeToggle() {
           <Moon
             size={20}
             strokeWidth={1.8}
-            className="text-slate-600 dark:text-slate-200"
+            className="text-slate-400 dark:text-slate-200"
           />
         )
       ) : (
