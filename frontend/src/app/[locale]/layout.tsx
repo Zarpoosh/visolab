@@ -31,7 +31,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <Navbar d={d} locale={locale} />
           <main>{children}</main>
-          <Footer d={d} />
+          <Footer d={d} locale={locale} />
         </ThemeProvider>
       </body>
     </html>
