@@ -6,7 +6,7 @@ const en = {
     { href: '/#projects', label: 'Projects' },
     { href: '/contact', label: 'Contact Us' },
   ],
-  cta: { consult: 'Request a Consultation' },
+  cta: { consult: 'Consultation' },
   hero: {
     badge: 'Innovative Technology. Real Impact.',
     title: 'Transforming Ideas Into', highlight: 'Intelligent', title2: 'Solutions',

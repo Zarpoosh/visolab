@@ -39,7 +39,7 @@ export default function Navbar({ d, locale }: { d: Dict; locale: Locale }) {
             <Link
               key={n.href}
               href={`/${locale}${n.href === "/" ? "" : n.href}`}
-              className="text-lg transition-colors duration-200 hover:text-brand"
+              className="text-lg transition-colors text-slate-300 duration-200 hover:text-brand"
             >
               {n.label}
             </Link>
@@ -60,7 +60,7 @@ export default function Navbar({ d, locale }: { d: Dict; locale: Locale }) {
               background:
                 "linear-gradient(88deg, rgba(0,221,237,0.7) 0%, rgba(87,117,199,0.79) 50%, rgba(114,52,191,0.81) 100%)",
             }}
-            className="btn-primary mt-3 flex w-full justify-center text-white"
+            className="btn-primary mt-auto flex w-full justify-center text-white"
           >
             {d.cta.consult}
           </Link>
