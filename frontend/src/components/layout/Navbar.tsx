@@ -15,7 +15,7 @@ export default function Navbar({ d, locale }: { d: Dict; locale: Locale }) {
   const closeMenu = () => setIsOpen(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200/60 bg-slate-800 backdrop-blur-xl dark:border-white/10 dark:bg-[#070d1f]/80">
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-slate-900/70 backdrop-blur-xl backdrop-saturate-150 dark:bg-[#070d1f]/40">
       <div className="container-x flex h-16 items-center justify-between gap-4">
         {/* Logo */}
         <Link
@@ -34,7 +34,7 @@ export default function Navbar({ d, locale }: { d: Dict; locale: Locale }) {
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden items-center gap-6 text-sm md:flex" >
+        <nav className="hidden items-center gap-6 text-sm md:flex">
           {d.nav.map((n) => (
             <Link
               key={n.href}
@@ -55,16 +55,14 @@ export default function Navbar({ d, locale }: { d: Dict; locale: Locale }) {
           {/* Desktop CTA */}
           <Link
             href={`/${locale}/contact`}
-            onClick={closeMenu}
             style={{
               background:
                 "linear-gradient(88deg, rgba(0,221,237,0.7) 0%, rgba(87,117,199,0.79) 50%, rgba(114,52,191,0.81) 100%)",
             }}
-            className="btn-primary mt-auto flex w-full justify-center text-white"
+            className="btn-primary mt-auto hidden w-full justify-center text-white min-[423px]:flex"
           >
             {d.cta.consult}
           </Link>
-
           {/* Mobile Hamburger */}
           <button
             type="button"
@@ -72,7 +70,7 @@ export default function Navbar({ d, locale }: { d: Dict; locale: Locale }) {
             aria-label={isOpen ? "Close menu" : "Open menu"}
             aria-expanded={isOpen}
             aria-controls="mobile-navigation"
-            className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200/70 bg-white/60 text-slate-800 shadow-sm transition-all duration-300 hover:bg-slate-100 dark:border-white/10 dark:bg-white/5 dark:text-white dark:hover:bg-white/10 md:hidden"
+            className="flex h-10 w-10 items-center justify-center text-white  md:hidden"
           >
             <span className="relative flex h-5 w-5 items-center justify-center">
               <Menu
@@ -102,7 +100,7 @@ export default function Navbar({ d, locale }: { d: Dict; locale: Locale }) {
         id="mobile-navigation"
         aria-hidden={!isOpen}
         inert={!isOpen}
-        className={`absolute left-0 right-0 top-full overflow-hidden border-b border-slate-200/60 bg-white/85 shadow-xl shadow-slate-900/5 backdrop-blur-2xl transition-all duration-300 ease-in-out dark:border-white/10 dark:bg-[#070d1f]/90 md:hidden ${
+        className={`absolute left-0 right-0 top-full overflow-hidden border-b border-white/10 bg-slate-900/70  backdrop-saturate-150 shadow-xl shadow-slate-900/5 backdrop-blur-2xl transition-all duration-300 ease-in-out dark:border-white/10 dark:bg-[#070d1f]/90 md:hidden ${
           isOpen
             ? "max-h-[500px] translate-y-0 opacity-100"
             : "pointer-events-none max-h-0 -translate-y-2 opacity-0"
@@ -117,7 +115,7 @@ export default function Navbar({ d, locale }: { d: Dict; locale: Locale }) {
               style={{
                 transitionDelay: isOpen ? `${index * 40}ms` : "0ms",
               }}
-              className={`rounded-xl px-4 py-3 text-base font-medium text-slate-700 transition-all duration-300 hover:bg-slate-100 hover:text-brand dark:text-slate-200 dark:hover:bg-white/10 ${
+              className={`rounded-xl px-4 py-3 text-base font-medium text-slate-200 transition-all duration-300 hover:bg-slate-500 hover:text-slate-100 dark:text-slate-200 dark:hover:bg-white/10 ${
                 isOpen
                   ? "translate-x-0 opacity-100"
                   : "-translate-x-3 opacity-0"

@@ -16,20 +16,20 @@ const en = {
   services: {
     eyebrow: 'Our Services', title: 'Cutting-Edge Technologies for a Smarter Tomorrow',
     items: [
-      { icon: '🧠', name: 'Artificial Intelligence', desc: 'Smart solutions with advanced AI.' },
-      { icon: '👁️', name: 'Computer Vision', desc: 'Detect objects, people and gestures.' },
-      { icon: '🖼️', name: 'Image Processing', desc: 'Turn images into insights.' },
-      { icon: '📈', name: 'Machine Learning', desc: 'Learn. Adapt. Grow.' },
-      { icon: '💻', name: 'Software Development', desc: 'Build. Innovate. Scale.' },
-      { icon: '⚙️', name: 'Intelligent Automation', desc: 'Automate for impact.' },
+      { icon: 'HeartPulse', name: 'Artificial Intelligence', desc: 'Smart solutions with advanced AI.' },
+      { icon: 'GraduationCap', name: 'Computer Vision', desc: 'Detect objects, people and gestures.' },
+      { icon: 'Factory', name: 'Image Processing', desc: 'Turn images into insights.' },
+      { icon: 'ScanEye', name: 'Machine Learning', desc: 'Learn. Adapt. Grow.' },
+      { icon: 'BrainCircuit', name: 'Software Development', desc: 'Build. Innovate. Scale.' },
+      { icon: 'Bot', name: 'Intelligent Automation', desc: 'Automate for impact.' },
     ],
   },
   projects: {
     eyebrow: 'Our Projects', title: 'Turning Innovation into Real-World Solutions',
     items: [
-      { name: 'Air Draw', desc: 'Gesture-based drawing system' },
-      { name: 'Hand Gesture Recognition', desc: '2D/3D hand tracking' },
-      { name: 'Computer Vision Apps', desc: 'Smart visual analysis for cities' },
+      { name: 'AI Healthcare', desc: 'Smart Healthcare and Rehabilitation Solutions' },
+      { name: 'AI Industry', desc: 'Quality Control and Industrial Automation' },
+      { name: 'AI Education', desc: 'Interactive and Smart Education' },
     ],
   },
   stats: [

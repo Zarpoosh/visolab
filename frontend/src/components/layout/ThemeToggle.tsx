@@ -11,7 +11,7 @@ export default function ThemeToggle() {
   return (
     <button
       aria-label="Toggle theme"
-      className="btn-ghost !px-3 "
+      className="btn-ghost !px-3 hover:bg-white/10"
       onClick={() => setTheme(dark ? "light" : "dark")}
     >
       {mounted ? (
@@ -21,7 +21,7 @@ export default function ThemeToggle() {
           <Moon
             size={20}
             strokeWidth={1.8}
-            className="text-slate-400 dark:text-slate-200"
+            className="text-slate-300 "
           />
         )
       ) : (

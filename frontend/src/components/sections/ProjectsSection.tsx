@@ -1,10 +1,10 @@
-import SectionHeading from '@/components/common/SectionHeading';
-import type { Dict } from '@/lib/i18n';
+import SectionHeading from "@/components/common/SectionHeading";
+import type { Dict } from "@/lib/i18n";
 
 const projectImages = [
-  '/images/project/img1.png',
-  '/images/project/img2.png',
-  '/images/project/img3.png',
+  "/images/project/pro1.webp",
+  "/images/project/pro3.webp",
+  "/images/project/pro2.webp",
 ];
 
 export default function ProjectsSection({ d }: { d: Dict }) {
@@ -20,7 +20,9 @@ export default function ProjectsSection({ d }: { d: Dict }) {
             key={i.name}
             className="group relative flex h-56 flex-col justify-end overflow-hidden rounded-2xl bg-cover bg-center p-4 text-white"
             style={{
-              backgroundImage: `url('${projectImages[idx % projectImages.length]}')`,
+              backgroundImage: `url('${
+                projectImages[idx % projectImages.length]
+              }')`,
             }}
           >
             {/* لایه تاریک برای خوانایی متن */}
