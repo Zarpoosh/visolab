@@ -2,7 +2,8 @@
 import { useState, type FormEvent } from "react";
 import type { Dict } from "@/lib/i18n";
 
-const API = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:4000/api";
+// const API = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:4000/api";
+const API = '/api';
 const textFields = ["name", "email", "company"] as const;
 const inputCls =
   "mt-1 w-full rounded-lg border border-slate-300 bg-transparent px-3 py-2 dark:border-white/20";
