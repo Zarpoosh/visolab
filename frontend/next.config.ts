@@ -11,6 +11,7 @@ const securityHeaders = [
 const config: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
+  output: 'standalone',
   headers: async () => [{ source: '/(.*)', headers: securityHeaders }],
 };
 export default config;
