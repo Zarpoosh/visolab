@@ -1,13 +1,12 @@
-import type { ComponentType, SVGProps } from 'react';
+import type { ComponentType, ComponentProps } from 'react';
 import { AE, AF, CA, CN, DE, FR, GB, IN, IQ, IR, RU, TR, US } from 'country-flag-icons/react/3x2';
 
 export type Country = {
   code: string;
   dial: string;
   name: { en: string; fa: string };
-  Flag: ComponentType<SVGProps<SVGSVGElement>>;
+  Flag: ComponentType<ComponentProps<typeof IR>>;
 };
-
 // Add more countries here (and import their flag above).
 export const countries: Country[] = [
   { code: 'IR', dial: '+98', name: { en: 'Iran', fa: 'ایران' }, Flag: IR },
