@@ -537,6 +537,7 @@ export const ContactRequestScalarFieldEnum = {
   company: 'company',
   topic: 'topic',
   message: 'message',
+  phone: 'phone',
   createdAt: 'createdAt'
 } as const
 

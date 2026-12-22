@@ -1,0 +1,1 @@
+ALTER TABLE "ContactRequest" ADD COLUMN "phone" TEXT NOT NULL DEFAULT '';

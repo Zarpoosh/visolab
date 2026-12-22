@@ -31,6 +31,7 @@ export type ContactRequestMinAggregateOutputType = {
   company: string | null
   topic: string | null
   message: string | null
+  phone: string | null
   createdAt: Date | null
 }
 
@@ -41,6 +42,7 @@ export type ContactRequestMaxAggregateOutputType = {
   company: string | null
   topic: string | null
   message: string | null
+  phone: string | null
   createdAt: Date | null
 }
 
@@ -51,6 +53,7 @@ export type ContactRequestCountAggregateOutputType = {
   company: number
   topic: number
   message: number
+  phone: number
   createdAt: number
   _all: number
 }
@@ -63,6 +66,7 @@ export type ContactRequestMinAggregateInputType = {
   company?: true
   topic?: true
   message?: true
+  phone?: true
   createdAt?: true
 }
 
@@ -73,6 +77,7 @@ export type ContactRequestMaxAggregateInputType = {
   company?: true
   topic?: true
   message?: true
+  phone?: true
   createdAt?: true
 }
 
@@ -83,6 +88,7 @@ export type ContactRequestCountAggregateInputType = {
   company?: true
   topic?: true
   message?: true
+  phone?: true
   createdAt?: true
   _all?: true
 }
@@ -166,6 +172,7 @@ export type ContactRequestGroupByOutputType = {
   company: string | null
   topic: string
   message: string
+  phone: string
   createdAt: Date
   _count: ContactRequestCountAggregateOutputType | null
   _min: ContactRequestMinAggregateOutputType | null
@@ -197,6 +204,7 @@ export type ContactRequestWhereInput = {
   company?: Prisma.StringNullableFilter<"ContactRequest"> | string | null
   topic?: Prisma.StringFilter<"ContactRequest"> | string
   message?: Prisma.StringFilter<"ContactRequest"> | string
+  phone?: Prisma.StringFilter<"ContactRequest"> | string
   createdAt?: Prisma.DateTimeFilter<"ContactRequest"> | Date | string
 }
 
@@ -207,6 +215,7 @@ export type ContactRequestOrderByWithRelationInput = {
   company?: Prisma.SortOrderInput | Prisma.SortOrder
   topic?: Prisma.SortOrder
   message?: Prisma.SortOrder
+  phone?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
 }
 
@@ -220,6 +229,7 @@ export type ContactRequestWhereUniqueInput = Prisma.AtLeast<{
   company?: Prisma.StringNullableFilter<"ContactRequest"> | string | null
   topic?: Prisma.StringFilter<"ContactRequest"> | string
   message?: Prisma.StringFilter<"ContactRequest"> | string
+  phone?: Prisma.StringFilter<"ContactRequest"> | string
   createdAt?: Prisma.DateTimeFilter<"ContactRequest"> | Date | string
 }, "id">
 
@@ -230,6 +240,7 @@ export type ContactRequestOrderByWithAggregationInput = {
   company?: Prisma.SortOrderInput | Prisma.SortOrder
   topic?: Prisma.SortOrder
   message?: Prisma.SortOrder
+  phone?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   _count?: Prisma.ContactRequestCountOrderByAggregateInput
   _max?: Prisma.ContactRequestMaxOrderByAggregateInput
@@ -246,6 +257,7 @@ export type ContactRequestScalarWhereWithAggregatesInput = {
   company?: Prisma.StringNullableWithAggregatesFilter<"ContactRequest"> | string | null
   topic?: Prisma.StringWithAggregatesFilter<"ContactRequest"> | string
   message?: Prisma.StringWithAggregatesFilter<"ContactRequest"> | string
+  phone?: Prisma.StringWithAggregatesFilter<"ContactRequest"> | string
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"ContactRequest"> | Date | string
 }
 
@@ -256,6 +268,7 @@ export type ContactRequestCreateInput = {
   company?: string | null
   topic: string
   message: string
+  phone?: string
   createdAt?: Date | string
 }
 
@@ -266,6 +279,7 @@ export type ContactRequestUncheckedCreateInput = {
   company?: string | null
   topic: string
   message: string
+  phone?: string
   createdAt?: Date | string
 }
 
@@ -276,6 +290,7 @@ export type ContactRequestUpdateInput = {
   company?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   topic?: Prisma.StringFieldUpdateOperationsInput | string
   message?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
@@ -286,6 +301,7 @@ export type ContactRequestUncheckedUpdateInput = {
   company?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   topic?: Prisma.StringFieldUpdateOperationsInput | string
   message?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
@@ -296,6 +312,7 @@ export type ContactRequestCreateManyInput = {
   company?: string | null
   topic: string
   message: string
+  phone?: string
   createdAt?: Date | string
 }
 
@@ -306,6 +323,7 @@ export type ContactRequestUpdateManyMutationInput = {
   company?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   topic?: Prisma.StringFieldUpdateOperationsInput | string
   message?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
@@ -316,6 +334,7 @@ export type ContactRequestUncheckedUpdateManyInput = {
   company?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   topic?: Prisma.StringFieldUpdateOperationsInput | string
   message?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
@@ -326,6 +345,7 @@ export type ContactRequestCountOrderByAggregateInput = {
   company?: Prisma.SortOrder
   topic?: Prisma.SortOrder
   message?: Prisma.SortOrder
+  phone?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
 }
 
@@ -336,6 +356,7 @@ export type ContactRequestMaxOrderByAggregateInput = {
   company?: Prisma.SortOrder
   topic?: Prisma.SortOrder
   message?: Prisma.SortOrder
+  phone?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
 }
 
@@ -346,6 +367,7 @@ export type ContactRequestMinOrderByAggregateInput = {
   company?: Prisma.SortOrder
   topic?: Prisma.SortOrder
   message?: Prisma.SortOrder
+  phone?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
 }
 
@@ -370,6 +392,7 @@ export type ContactRequestSelect<ExtArgs extends runtime.Types.Extensions.Intern
   company?: boolean
   topic?: boolean
   message?: boolean
+  phone?: boolean
   createdAt?: boolean
 }, ExtArgs["result"]["contactRequest"]>
 
@@ -380,6 +403,7 @@ export type ContactRequestSelectCreateManyAndReturn<ExtArgs extends runtime.Type
   company?: boolean
   topic?: boolean
   message?: boolean
+  phone?: boolean
   createdAt?: boolean
 }, ExtArgs["result"]["contactRequest"]>
 
@@ -390,6 +414,7 @@ export type ContactRequestSelectUpdateManyAndReturn<ExtArgs extends runtime.Type
   company?: boolean
   topic?: boolean
   message?: boolean
+  phone?: boolean
   createdAt?: boolean
 }, ExtArgs["result"]["contactRequest"]>
 
@@ -400,10 +425,11 @@ export type ContactRequestSelectScalar = {
   company?: boolean
   topic?: boolean
   message?: boolean
+  phone?: boolean
   createdAt?: boolean
 }
 
-export type ContactRequestOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "email" | "company" | "topic" | "message" | "createdAt", ExtArgs["result"]["contactRequest"]>
+export type ContactRequestOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "email" | "company" | "topic" | "message" | "phone" | "createdAt", ExtArgs["result"]["contactRequest"]>
 
 export type $ContactRequestPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   name: "ContactRequest"
@@ -415,6 +441,7 @@ export type $ContactRequestPayload<ExtArgs extends runtime.Types.Extensions.Inte
     company: string | null
     topic: string
     message: string
+    phone: string
     createdAt: Date
   }, ExtArgs["result"]["contactRequest"]>
   composites: {}
@@ -845,6 +872,7 @@ export interface ContactRequestFieldRefs {
   readonly company: Prisma.FieldRef<"ContactRequest", 'String'>
   readonly topic: Prisma.FieldRef<"ContactRequest", 'String'>
   readonly message: Prisma.FieldRef<"ContactRequest", 'String'>
+  readonly phone: Prisma.FieldRef<"ContactRequest", 'String'>
   readonly createdAt: Prisma.FieldRef<"ContactRequest", 'DateTime'>
 }
     

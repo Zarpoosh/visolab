@@ -4,6 +4,7 @@ import Hero from '@/components/sections/Hero';
 import ProjectsSection from '@/components/sections/ProjectsSection';
 import ServicesSection from '@/components/sections/ServicesSection';
 import StatsSection from '@/components/sections/StatsSection';
+import Reveal from '@/components/common/Reveal';
 import { getDict, isLocale } from '@/lib/i18n';
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
@@ -14,9 +15,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     <>
       <Hero d={d} locale={locale} />
       <ServicesSection d={d} />
-      <ProjectsSection d={d} />
-      <StatsSection d={d} />
-      <CtaBanner d={d} locale={locale} />
+      <Reveal><ProjectsSection d={d} /></Reveal>
+      <Reveal><StatsSection d={d} /></Reveal>
+      <Reveal><CtaBanner d={d} locale={locale} /></Reveal>
     </>
   );
 }

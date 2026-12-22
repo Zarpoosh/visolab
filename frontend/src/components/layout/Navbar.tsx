@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Menu, X } from "lucide-react";
@@ -8,14 +8,17 @@ import { Menu, X } from "lucide-react";
 import type { Dict, Locale } from "@/lib/i18n";
 import LocaleSwitch from "./LocaleSwitch";
 import ThemeToggle from "./ThemeToggle";
+import { useClickOutside } from "@/hooks/useClickOutside";
 
 export default function Navbar({ d, locale }: { d: Dict; locale: Locale }) {
   const [isOpen, setIsOpen] = useState(false);
 
   const closeMenu = () => setIsOpen(false);
+  const ref = useRef<HTMLElement>(null);
+  useClickOutside(ref, closeMenu, isOpen);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-slate-900/70 backdrop-blur-xl backdrop-saturate-150 dark:bg-[#070d1f]/40">
+    <header ref={ref} className="sticky top-0 z-50 border-b border-white/10 bg-slate-900/70 backdrop-blur-xl backdrop-saturate-150 dark:bg-[#070d1f]/40">
       <div className="container-x flex h-16 items-center justify-between gap-4">
         {/* Logo */}
         <Link

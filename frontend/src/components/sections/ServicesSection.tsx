@@ -1,4 +1,5 @@
 import SectionHeading from "@/components/common/SectionHeading";
+import Reveal from "@/components/common/Reveal";
 import type { Dict } from "@/lib/i18n";
 import {
   HeartPulse,
@@ -31,9 +32,9 @@ export default function ServicesSection({ d }: { d: Dict }) {
             serviceIcons[i.icon as keyof typeof serviceIcons];
 
           return (
+            <Reveal key={i.name} delay={index * 120} className="h-full">
             <article
-              key={i.name}
-              className="group relative isolate overflow-hidden rounded-2xl border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur-xl transition-all duration-500 hover:-translate-y-2 hover:border-blue-400/60 hover:shadow-xl hover:shadow-blue-500/10 dark:border-white/10 dark:bg-slate-900/60 dark:hover:border-cyan-400/40 dark:hover:shadow-cyan-500/10"
+              className="h-full group relative isolate overflow-hidden rounded-2xl border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur-xl transition-all duration-500 hover:-translate-y-2 hover:border-blue-400/60 hover:shadow-xl hover:shadow-blue-500/10 dark:border-white/10 dark:bg-slate-900/60 dark:hover:border-cyan-400/40 dark:hover:shadow-cyan-500/10"
               style={{ animationDelay: `${index * 100}ms` }}
             >
               {/* Background Glow */}
@@ -78,6 +79,7 @@ export default function ServicesSection({ d }: { d: Dict }) {
                 </div>
               </div>
             </article>
+            </Reveal>
           );
         })}
       </div>

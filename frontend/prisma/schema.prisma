@@ -14,5 +14,6 @@ model ContactRequest {
   company   String?
   topic     String
   message   String
+  phone     String   @default("")
   createdAt DateTime @default(now())
 }
