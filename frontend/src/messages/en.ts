@@ -64,7 +64,7 @@ const en = {
     cardLink: 'View our digital business card', contactLink: 'Request a Consultation',
   },
   card: {
-    eyebrow: 'Digital Business Card', title: 'Our Business Card', hint: 'Click the card to flip it',
+    eyebrow: 'Digital Business Card', title: 'Our Business Card', hint: 'Click the card to flip it',questionary:"Participate in the survey",
     taglines: ['AI', 'Vision', 'Innovation'],
     location: 'Based at the Growth Center, University of Mohaghegh Ardabili',
     copied: 'Copied', backTitle: 'Our Fields', scan: 'Scan to visit our website',
@@ -73,6 +73,6 @@ const en = {
       { icon: 'BrainCircuit', name: 'AI' }, { icon: 'ScanEye', name: 'Vision' }, { icon: 'Code', name: 'Software' },
     ],
   },
-  footer: { about: 'Intelligent solutions built on AI, computer vision and modern software.', links: 'Quick Links', contact: 'Contact', social: 'Follow Us', phone: 'Phone', email: 'Email', rights: 'All rights reserved.' },
+  footer: { about: 'Intelligent solutions built on AI, computer vision and modern software.', links: 'Quick Links', contact: 'Contact', social: 'Follow Us', phone: 'Phone', email: 'Email', rights: 'All rights reserved.' , developer:"Developed by Minoo Zarpoosh"},
 };
 export default en;

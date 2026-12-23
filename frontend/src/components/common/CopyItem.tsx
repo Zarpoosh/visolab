@@ -19,14 +19,31 @@ export default function CopyItem({ icon, text, value, copiedLabel, ltr = false }
   }
 
   return (
-    <button type="button" onClick={copy} className="group flex w-full items-center gap-2 rounded-lg px-2 py-1 text-start text-xs text-slate-200 transition hover:bg-white/10">
-      <span className="text-cyan-300" aria-hidden>{icon}</span>
-      <span className="flex-1 truncate" dir={ltr ? 'ltr' : undefined}>{text}</span>
-      {copied ? (
-        <span className="flex items-center gap-1 text-[10px] text-emerald-400"><Check size={13} />{copiedLabel}</span>
-      ) : (
-        <Copy size={13} className="opacity-0 transition group-hover:opacity-70 group-focus-visible:opacity-70" aria-hidden />
-      )}
-    </button>
+    <button
+  type="button"
+  onClick={copy}
+  dir="ltr"
+  className="group border border-slate-600 m-0.3 flex w-full items-center gap-2 rounded-lg px-2 py-1 text-left text-xs text-slate-200 transition hover:bg-white/10"
+>
+  <span className="shrink-0 text-cyan-300" aria-hidden>
+    {icon}
+  </span>
+
+  <span className="flex-1 truncate text-left" dir="ltr">
+    {text}
+  </span>
+
+  {copied ? (
+    <span className="flex shrink-0 items-center gap-1 text-[10px] text-emerald-400">
+      <Check size={13} />
+      {copiedLabel}
+    </span>
+  ) : (
+    <Copy
+      size={13}
+      className="shrink-0 opacity-0 transition opacity-70 border- "
+    />
+  )}
+</button>
   );
 }

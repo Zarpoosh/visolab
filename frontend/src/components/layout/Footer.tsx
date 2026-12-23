@@ -40,6 +40,7 @@ export default function Footer({ d, locale }: { d: Dict; locale: Locale }) {
       <div className="border-t border-slate-200 py-4 text-center text-xs text-slate-500 dark:border-white/10">
         © {new Date().getFullYear()} {d.brand}. {f.rights}
       </div>
+      <p className='pb-2 text-center text-xs text-slate-500 dark:border-white/10'>{f.developer}</p>
     </footer>
   );
 }

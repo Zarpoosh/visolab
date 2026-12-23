@@ -18,7 +18,9 @@ export default async function CardPage({ params }: { params: Promise<{ locale: s
         <h1 className="text-3xl font-bold sm:text-4xl">{card.title}</h1>
       </Reveal>
       <BusinessCard t={card} />
-      <p className="text-sm text-slate-500 dark:text-slate-400">{card.hint}</p>
+      <p className="text-sm text-slate-500 dark:text-slate-400" >{card.hint}</p>
+      <a  className="text-sm text-slate-500 dark:text-slate-400 blank text-blue-400 mt-[-35px]" href='https://survey.porsline.ir/s/dQogr9XI'  target="_blank" >{card.questionary}🔗</a>
+
     </section>
   );
 }
