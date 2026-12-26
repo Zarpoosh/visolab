@@ -31,7 +31,8 @@ export async function POST(req: NextRequest) {
   try {
     await prisma.contactRequest.create({ data: parsed.data });
     return NextResponse.json({ ok: true }, { headers: { 'Cache-Control': 'no-store' } });
-  } catch {
+  } catch (error) {
+    console.error("[CONTACT_API_ERROR]", error);
     return fail(500);
   }
 }
